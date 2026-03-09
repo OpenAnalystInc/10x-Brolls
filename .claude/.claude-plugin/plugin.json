@@ -1,0 +1,27 @@
+{
+  "name": "10x-brolls",
+  "description": "Professional video production with brand management using Remotion. Create branded video content for YouTube, TikTok, Instagram, and more.",
+  "version": "1.0.0",
+  "author": {
+    "name": "10x-Brolls"
+  },
+  "homepage": "https://github.com/10x-brolls/10x-brolls",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/10x-brolls/10x-brolls.git"
+  },
+  "license": "MIT",
+  "keywords": [
+    "remotion",
+    "video",
+    "production",
+    "brand",
+    "youtube",
+    "tiktok",
+    "instagram",
+    "animation",
+    "react"
+  ],
+  "skills": "../skills",
+  "hooks": "../hooks/hooks.json"
+}

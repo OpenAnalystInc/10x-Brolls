@@ -1,0 +1,18 @@
+[
+  {
+    "id": "vibe-marketing-promo",
+    "name": "10x Vibe Marketing Promo",
+    "description": "30-second kinetic typography video highlighting 10x.in's Vibe Marketing approach - emotional ROI, 710+ skills, community-centric positioning",
+    "brandId": "openanalyst-10x",
+    "createdAt": "2026-01-30T00:00:00.000Z",
+    "updatedAt": "2026-01-30T00:00:00.000Z",
+    "status": "active",
+    "compositions": ["kinetic-highlight-reel"],
+    "outputDir": "./output/vibe-marketing-promo",
+    "settings": {
+      "defaultComposition": "kinetic-highlight-reel",
+      "autoSave": true,
+      "previewQuality": "high"
+    }
+  }
+]

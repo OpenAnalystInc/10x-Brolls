@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+out/
+output/
+
+# Remotion
+.remotion/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Brand config (generated)
+src/brands/*.config.ts
+
+# Active project file
+src/brands/.active-project
+
+# TypeScript
+*.tsbuildinfo
+
+# Local Claude settings (keep settings.local.json for local plugin testing)
+# .claude/settings.local.json

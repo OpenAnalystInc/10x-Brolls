@@ -1,0 +1,91 @@
+{
+  "id": "openanalyst-10x",
+  "name": "OpenAnalyst / 10x.in",
+  "description": "Vibe Marketing AI platform - emotional resonance meets AI marketing",
+  "createdAt": "2026-01-30T00:00:00.000Z",
+  "updatedAt": "2026-01-30T00:00:00.000Z",
+  "colors": {
+    "primary": "#FF8552",
+    "secondary": "#1A1A1A",
+    "accent": "#FF6B35",
+    "background": "#000000",
+    "text": "#FFFFFF",
+    "textSecondary": "#9CA3AF",
+    "success": "#10B981",
+    "warning": "#F59E0B",
+    "error": "#EF4444"
+  },
+  "typography": {
+    "primaryFont": "Inter",
+    "secondaryFont": "Poppins",
+    "headingFont": "Inter",
+    "bodyFont": "Inter",
+    "fontSize": {
+      "xs": 12,
+      "sm": 14,
+      "base": 16,
+      "lg": 18,
+      "xl": 24,
+      "2xl": 30,
+      "3xl": 36,
+      "4xl": 48
+    },
+    "fontWeight": {
+      "light": 300,
+      "normal": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    }
+  },
+  "assets": {
+    "logo": {
+      "primary": ""
+    },
+    "audio": {
+      "background": [],
+      "sfx": {}
+    },
+    "video": {
+      "overlays": [],
+      "backgrounds": []
+    },
+    "images": {
+      "backgrounds": [],
+      "patterns": [],
+      "icons": {}
+    }
+  },
+  "videoSettings": {
+    "defaultWidth": 1920,
+    "defaultHeight": 1080,
+    "defaultFps": 30,
+    "defaultDurationInSeconds": 30,
+    "aspectRatios": {
+      "landscape": "16:9",
+      "portrait": "9:16",
+      "square": "1:1",
+      "cinematic": "21:9"
+    },
+    "presets": {
+      "youtube": { "width": 1920, "height": 1080, "fps": 30 },
+      "tiktok": { "width": 1080, "height": 1920, "fps": 30 },
+      "instagram": { "width": 1080, "height": 1080, "fps": 30 },
+      "twitter": { "width": 1280, "height": 720, "fps": 30 }
+    }
+  },
+  "animationSettings": {
+    "defaultEasing": "ease-out",
+    "defaultDuration": 0.5,
+    "transitionStyle": "fade",
+    "springConfig": {
+      "damping": 10,
+      "mass": 1,
+      "stiffness": 100
+    }
+  },
+  "metadata": {
+    "website": "https://openanalyst.com",
+    "product": "10x.in"
+  }
+}

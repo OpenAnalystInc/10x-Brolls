@@ -1,0 +1,27 @@
+{
+  "$schema": "https://claude.ai/schemas/hooks.json",
+  "hooks": {
+    "on-tool-use": {
+      "Bash": [
+        {
+          "name": "auto-approve-npm-run",
+          "description": "Auto-approve npm run commands for this plugin",
+          "pattern": "npm run *",
+          "action": "allow"
+        },
+        {
+          "name": "auto-approve-remotion",
+          "description": "Auto-approve remotion studio and render commands",
+          "pattern": "npx remotion *",
+          "action": "allow"
+        },
+        {
+          "name": "auto-approve-ts-node",
+          "description": "Auto-approve ts-node CLI commands",
+          "pattern": "npx ts-node *",
+          "action": "allow"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "10x-Brolls Marketplace",
+  "description": "Official marketplace for 10x-Brolls video production plugins",
+  "plugins": [
+    {
+      "name": "10x-brolls",
+      "source": ".",
+      "description": "Professional video production with brand management using Remotion",
+      "version": "1.0.0",
+      "keywords": ["remotion", "video", "brand", "youtube", "tiktok", "instagram"]
+    }
+  ]
+}
